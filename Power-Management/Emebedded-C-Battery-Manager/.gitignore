@@ -1,0 +1,10 @@
+# Ignore Executables
+*.exe
+*.out
+bms
+
+# Ignore Object files
+*.o
+
+# Ignore Editor temporary files
+*.swp
